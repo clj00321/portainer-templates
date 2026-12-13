@@ -1,0 +1,28 @@
+name,url,maintainer,kind,notes
+portainer_official,https://raw.githubusercontent.com/portainer/templates/refs/heads/master/templates.json,https://github.com/portainer/templates/,collection,v2 (master branch; v3 available on v3 branch)
+technorabilia_lsio,https://raw.githubusercontent.com/technorabilia/portainer-templates/main/lsio/templates/templates.json,https://github.com/technorabilia/portainer-templates/,collection,LinuxServer.io based
+xneo1_templates,https://raw.githubusercontent.com/xneo1/portainer_templates/master/Template/template.json,https://github.com/xneo1/portainer_templates/,collection,
+mediadepot_templates,https://raw.githubusercontent.com/mediadepot/templates/master/portainer.json,https://github.com/mediadepot/templates/,collection,
+novaspirit_pihosted,https://raw.githubusercontent.com/novaspirit/pi-hosted/master/pi-hosted_template/template/portainer-v2.json,https://github.com/novaspirit/pi-hosted/,collection,Raspberry Pi focused
+qballjos_templates,https://raw.githubusercontent.com/Qballjos/portainer_templates/master/Template/template.json,https://github.com/Qballjos/portainer_templates/,collection,
+shmolf_templates,https://raw.githubusercontent.com/shmolf/portainer-templates/main/templates-2.0.json,https://github.com/shmolf/portainer-templates/,collection,
+mikestraney_templates,https://raw.githubusercontent.com/mikestraney/portainer-templates/master/templates.json,https://github.com/mikestraney/portainer-templates/,collection,
+selfhostedpro_templates,https://raw.githubusercontent.com/SelfhostedPro/selfhosted_templates/portainer-2.0/Template/template.json,https://github.com/SelfhostedPro/selfhosted_templates/,collection,
+dnburgess_templates,https://raw.githubusercontent.com/dnburgess/self-hosted-template/master/template.json,https://github.com/dnburgess/self-hosted-template/,collection,
+deployable_sh,https://deployable.sh/portainer/templates.json,https://github.com/deployable-sh/stacks/,collection,
+notaflightrisk_extras,https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/templates.json,https://github.com/NotAFlightRisk/portainer-templates-extras/,collection,
+homedex,https://raw.githubusercontent.com/HarshShah0203/homedex/main/portainer-template.json,https://github.com/HarshShah0203/homedex/,app,
+replayhaven,https://raw.githubusercontent.com/SauerExe/ReplayHaven/main/portainer-template.json,https://github.com/SauerExe/ReplayHaven/,app,
+ai_marketplace_monitor,https://raw.githubusercontent.com/BoPeng/ai-marketplace-monitor/main/deploy/portainer/templates.json,https://github.com/BoPeng/ai-marketplace-monitor/,app,
+libredb_studio,https://raw.githubusercontent.com/libredb/libredb-studio/main/portainer-template.json,https://github.com/libredb/libredb-studio/,app,
+seawise_client,https://raw.githubusercontent.com/seawise-io/seawise-client/main/portainer-template.json,https://github.com/seawise-io/seawise-client/,app,
+opentodo,https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/deploy/portainer/portainer-template.json,https://github.com/OpenTodoApp/OpenTodo/,app,
+armanckeser_selfhost,https://armanckeser.github.io/selfhost-apps/portainer/templates.json,https://github.com/armanckeser/selfhost-apps/,collection,
+yuvomi,https://raw.githubusercontent.com/ulsklyc/yuvomi/main/deploy/portainer/portainer-template.json,https://github.com/ulsklyc/yuvomi/,app,
+asobeast,https://raw.githubusercontent.com/AsoBeast/asobeast/main/portainer-template.json,https://github.com/AsoBeast/asobeast/,app,
+manawg,https://raw.githubusercontent.com/Abuarchiv/manawg/main/portainer-template.json,https://github.com/Abuarchiv/manawg/,app,
+ferret,https://raw.githubusercontent.com/ferret-project/ferret/main/contrib/portainer/template.json,https://github.com/ferret-project/ferret/,app,
+excaliself,https://raw.githubusercontent.com/maciekzygmunt/excaliself/main/portainer-template.json,https://github.com/maciekzygmunt/excaliself/,app,
+contrack,https://raw.githubusercontent.com/arvarik/contrack/main/portainer-template.json,https://github.com/arvarik/contrack/,app,
+life_console,https://raw.githubusercontent.com/TJ-coding/life-console/main/packaging/portainer/portainer-template.json,https://github.com/TJ-coding/life-console/,app,
+sitewatcher,https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/portainer-template.json,https://github.com/NikKurkov/sitewatcher/,app,
