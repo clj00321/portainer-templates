@@ -26,3 +26,9 @@ excaliself,https://raw.githubusercontent.com/maciekzygmunt/excaliself/main/porta
 contrack,https://raw.githubusercontent.com/arvarik/contrack/main/portainer-template.json,https://github.com/arvarik/contrack/,app,
 life_console,https://raw.githubusercontent.com/TJ-coding/life-console/main/packaging/portainer/portainer-template.json,https://github.com/TJ-coding/life-console/,app,
 sitewatcher,https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/portainer-template.json,https://github.com/NikKurkov/sitewatcher/,app,
+lissy93_templates,https://raw.githubusercontent.com/lissy93/portainer-templates/refs/heads/main/templates.json,https://github.com/lissy93/portainer-templates/,collection,Large v3 collection
+thelustriva_collection,https://raw.githubusercontent.com/TheLustriVA/portainer-templates-Nov-2022-collection/refs/heads/main/templates_2_2_rc_2_2.json,https://github.com/TheLustriVA/portainer-templates-Nov-2022-collection/,collection,Nov 2022 collection (v2)
+ntv_one_templates,https://raw.githubusercontent.com/ntv-one/portainer/refs/heads/main/template.json,https://github.com/ntv-one/portainer/,collection,
+ethibox_awesome_stacks,https://raw.githubusercontent.com/ethibox/awesome-stacks/refs/heads/master/templates.json,https://github.com/ethibox/awesome-stacks/,collection,Awesome stacks (v3)
+rakwireless_templates,https://raw.githubusercontent.com/RAKWireless/portainer-templates/refs/heads/master/portainer_app_template.json,https://github.com/RAKWireless/portainer-templates/,collection,RAK Wireless / IoT focused
+camunda_templates,https://raw.githubusercontent.com/camunda/portainer-templates/refs/heads/master/templates.json,https://github.com/camunda/portainer-templates/,collection,Camunda / BPM related
