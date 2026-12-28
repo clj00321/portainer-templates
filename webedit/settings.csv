@@ -40,3 +40,8 @@ djcath_templates,https://raw.githubusercontent.com/djcath/portainer_templates/ma
 smithart_templates,https://raw.githubusercontent.com/smithart/portainer-templates/master/templates.json,https://github.com/smithart/portainer-templates/,collection,
 telosalliance_v3,https://raw.githubusercontent.com/TelosAlliance/portainer_templates/main/templates-v3.json,https://github.com/TelosAlliance/portainer_templates/,collection,Telos Alliance products
 guekka_aggregator,https://raw.githubusercontent.com/Guekka/portainer_templates_aggregator/main/merged.json,https://github.com/Guekka/portainer_templates_aggregator/,collection,Daily aggregated popular templates
+geektektrob_templates,https://raw.githubusercontent.com/GeekTekRob/PortainerTemplates/main/Template.json,https://github.com/GeekTekRob/PortainerTemplates/,collection,Community collection combining several established template sources
+swarmlibs_templates,https://raw.githubusercontent.com/swarmlibs/portainer-templates/main/templates.json,https://github.com/swarmlibs/portainer-templates/,collection,Self-hosted and infrastructure templates
+swarmlibs_extras,https://raw.githubusercontent.com/swarmlibs/portainer-template-extras/main/templates.json,https://github.com/swarmlibs/portainer-template-extras/,collection,Additional infrastructure and utility templates
+psy0rz_hostbox,https://raw.githubusercontent.com/psy0rz/hostbox/main/templates.json,https://github.com/psy0rz/hostbox/,collection,Hosting core and application templates
+minetest4scrum_templates,https://raw.githubusercontent.com/minetest4scrum/portainer-template/main/templates.json,https://github.com/minetest4scrum/portainer-template/,app,Custom application templates
