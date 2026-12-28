@@ -1,42 +1,48 @@
-name,url,maintainer,kind,notes
-portainer_official,https://raw.githubusercontent.com/portainer/templates/refs/heads/master/templates.json,https://github.com/portainer/templates/,collection,v2 (master branch; v3 available on v3 branch)
-portainer_official_v3,https://raw.githubusercontent.com/portainer/templates/v3/templates.json,https://github.com/portainer/templates/,collection,Official v3 templates
-technorabilia_lsio,https://raw.githubusercontent.com/technorabilia/portainer-templates/main/lsio/templates/templates.json,https://github.com/technorabilia/portainer-templates/,collection,LinuxServer.io based
-xneo1_templates,https://raw.githubusercontent.com/xneo1/portainer_templates/master/Template/template.json,https://github.com/xneo1/portainer_templates/,collection,
-mediadepot_templates,https://raw.githubusercontent.com/mediadepot/templates/master/portainer.json,https://github.com/mediadepot/templates/,collection,
-novaspirit_pihosted,https://raw.githubusercontent.com/novaspirit/pi-hosted/master/pi-hosted_template/template/portainer-v2.json,https://github.com/novaspirit/pi-hosted/,collection,Raspberry Pi focused
-qballjos_templates,https://raw.githubusercontent.com/Qballjos/portainer_templates/master/Template/template.json,https://github.com/Qballjos/portainer_templates/,collection,
-shmolf_templates,https://raw.githubusercontent.com/shmolf/portainer-templates/main/templates-2.0.json,https://github.com/shmolf/portainer-templates/,collection,
-mikestraney_templates,https://raw.githubusercontent.com/mikestraney/portainer-templates/master/templates.json,https://github.com/mikestraney/portainer-templates/,collection,
-selfhostedpro_templates,https://raw.githubusercontent.com/SelfhostedPro/selfhosted_templates/portainer-2.0/Template/template.json,https://github.com/SelfhostedPro/selfhosted_templates/,collection,
-dnburgess_templates,https://raw.githubusercontent.com/dnburgess/self-hosted-template/master/template.json,https://github.com/dnburgess/self-hosted-template/,collection,
-deployable_sh,https://deployable.sh/portainer/templates.json,https://github.com/deployable-sh/stacks/,collection,
-notaflightrisk_extras,https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/templates.json,https://github.com/NotAFlightRisk/portainer-templates-extras/,collection,
-homedex,https://raw.githubusercontent.com/HarshShah0203/homedex/main/portainer-template.json,https://github.com/HarshShah0203/homedex/,app,
-replayhaven,https://raw.githubusercontent.com/SauerExe/ReplayHaven/main/portainer-template.json,https://github.com/SauerExe/ReplayHaven/,app,
-ai_marketplace_monitor,https://raw.githubusercontent.com/BoPeng/ai-marketplace-monitor/main/deploy/portainer/templates.json,https://github.com/BoPeng/ai-marketplace-monitor/,app,
-libredb_studio,https://raw.githubusercontent.com/libredb/libredb-studio/main/portainer-template.json,https://github.com/libredb/libredb-studio/,app,
-seawise_client,https://raw.githubusercontent.com/seawise-io/seawise-client/main/portainer-template.json,https://github.com/seawise-io/seawise-client/,app,
-opentodo,https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/deploy/portainer/portainer-template.json,https://github.com/OpenTodoApp/OpenTodo/,app,
-armanckeser_selfhost,https://armanckeser.github.io/selfhost-apps/portainer/templates.json,https://github.com/armanckeser/selfhost-apps/,collection,
-yuvomi,https://raw.githubusercontent.com/ulsklyc/yuvomi/main/deploy/portainer/portainer-template.json,https://github.com/ulsklyc/yuvomi/,app,
-asobeast,https://raw.githubusercontent.com/AsoBeast/asobeast/main/portainer-template.json,https://github.com/AsoBeast/asobeast/,app,
-manawg,https://raw.githubusercontent.com/Abuarchiv/manawg/main/portainer-template.json,https://github.com/Abuarchiv/manawg/,app,
-ferret,https://raw.githubusercontent.com/ferret-project/ferret/main/contrib/portainer/template.json,https://github.com/ferret-project/ferret/,app,
-excaliself,https://raw.githubusercontent.com/maciekzygmunt/excaliself/main/portainer-template.json,https://github.com/maciekzygmunt/excaliself/,app,
-contrack,https://raw.githubusercontent.com/arvarik/contrack/main/portainer-template.json,https://github.com/arvarik/contrack/,app,
-life_console,https://raw.githubusercontent.com/TJ-coding/life-console/main/packaging/portainer/portainer-template.json,https://github.com/TJ-coding/life-console/,app,
-sitewatcher,https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/portainer-template.json,https://github.com/NikKurkov/sitewatcher/,app,
-lissy93_templates,https://raw.githubusercontent.com/lissy93/portainer-templates/refs/heads/main/templates.json,https://github.com/lissy93/portainer-templates/,collection,Large v3 collection
-thelustriva_collection,https://raw.githubusercontent.com/TheLustriVA/portainer-templates-Nov-2022-collection/refs/heads/main/templates_2_2_rc_2_2.json,https://github.com/TheLustriVA/portainer-templates-Nov-2022-collection/,collection,Nov 2022 collection (v2)
-ntv_one_templates,https://raw.githubusercontent.com/ntv-one/portainer/refs/heads/main/template.json,https://github.com/ntv-one/portainer/,collection,
-ethibox_awesome_stacks,https://raw.githubusercontent.com/ethibox/awesome-stacks/refs/heads/master/templates.json,https://github.com/ethibox/awesome-stacks/,collection,Awesome stacks (v3)
-rakwireless_templates,https://raw.githubusercontent.com/RAKWireless/portainer-templates/refs/heads/master/portainer_app_template.json,https://github.com/RAKWireless/portainer-templates/,collection,RAK Wireless / IoT focused
-camunda_templates,https://raw.githubusercontent.com/camunda/portainer-templates/refs/heads/master/templates.json,https://github.com/camunda/portainer-templates/,collection,Camunda / BPM related
-nucs_merged,https://raw.githubusercontent.com/Nucs/portainer_templates/main/releases/templates.json,https://github.com/Nucs/portainer_templates/,collection,Merged templates (weekly updates)
-docker_friends,https://raw.githubusercontent.com/docker-friends/portainer-templates/main/app-templates.json,https://github.com/docker-friends/portainer-templates/,collection,Community-driven collection
-dockyard_bauerpawel,https://raw.githubusercontent.com/bauerpawel/DOCKYARD/main/templates.json,https://github.com/bauerpawel/DOCKYARD/,collection,v3 gallery (YAML-generated)
-djcath_templates,https://raw.githubusercontent.com/djcath/portainer_templates/master/Template/template.json,https://github.com/djcath/portainer_templates/,collection,Selfhosted / media focused
-smithart_templates,https://raw.githubusercontent.com/smithart/portainer-templates/master/templates.json,https://github.com/smithart/portainer-templates/,collection,
-telosalliance_v3,https://raw.githubusercontent.com/TelosAlliance/portainer_templates/main/templates-v3.json,https://github.com/TelosAlliance/portainer_templates/,collection,Telos Alliance products
-guekka_aggregator,https://raw.githubusercontent.com/Guekka/portainer_templates_aggregator/main/merged.json,https://github.com/Guekka/portainer_templates_aggregator/,collection,Daily aggregated popular templates
+name,url,maintainer,kind,portainer_version,notes
+portainer_official,https://raw.githubusercontent.com/portainer/templates/refs/heads/master/templates.json,https://github.com/portainer/templates/,collection,v2,Master branch
+portainer_official_v3,https://raw.githubusercontent.com/portainer/templates/v3/templates.json,https://github.com/portainer/templates/,collection,v3,Official v3 templates
+technorabilia_lsio,https://raw.githubusercontent.com/technorabilia/portainer-templates/main/lsio/templates/templates.json,https://github.com/technorabilia/portainer-templates/,collection,unknown,LinuxServer.io based
+xneo1_templates,https://raw.githubusercontent.com/xneo1/portainer_templates/master/Template/template.json,https://github.com/xneo1/portainer_templates/,collection,unknown,
+mediadepot_templates,https://raw.githubusercontent.com/mediadepot/templates/master/portainer.json,https://github.com/mediadepot/templates/,collection,unknown,
+novaspirit_pihosted,https://raw.githubusercontent.com/novaspirit/pi-hosted/master/pi-hosted_template/template/portainer-v2.json,https://github.com/novaspirit/pi-hosted/,collection,v2,Raspberry Pi focused
+qballjos_templates,https://raw.githubusercontent.com/Qballjos/portainer_templates/master/Template/template.json,https://github.com/Qballjos/portainer_templates/,collection,unknown,
+shmolf_templates,https://raw.githubusercontent.com/shmolf/portainer-templates/main/templates-2.0.json,https://github.com/shmolf/portainer-templates/,collection,v2,
+mikestraney_templates,https://raw.githubusercontent.com/mikestraney/portainer-templates/master/templates.json,https://github.com/mikestraney/portainer-templates/,collection,unknown,
+selfhostedpro_templates,https://raw.githubusercontent.com/SelfhostedPro/selfhosted_templates/portainer-2.0/Template/template.json,https://github.com/SelfhostedPro/selfhosted_templates/,collection,v2,
+dnburgess_templates,https://raw.githubusercontent.com/dnburgess/self-hosted-template/master/template.json,https://github.com/dnburgess/self-hosted-template/,collection,unknown,
+deployable_sh,https://deployable.sh/portainer/templates.json,https://github.com/deployable-sh/stacks/,collection,unknown,
+notaflightrisk_extras,https://raw.githubusercontent.com/NotAFlightRisk/portainer-templates-extras/main/templates.json,https://github.com/NotAFlightRisk/portainer-templates-extras/,collection,unknown,
+homedex,https://raw.githubusercontent.com/HarshShah0203/homedex/main/portainer-template.json,https://github.com/HarshShah0203/homedex/,app,unknown,
+replayhaven,https://raw.githubusercontent.com/SauerExe/ReplayHaven/main/portainer-template.json,https://github.com/SauerExe/ReplayHaven/,app,unknown,
+ai_marketplace_monitor,https://raw.githubusercontent.com/BoPeng/ai-marketplace-monitor/main/deploy/portainer/templates.json,https://github.com/BoPeng/ai-marketplace-monitor/,app,unknown,
+libredb_studio,https://raw.githubusercontent.com/libredb/libredb-studio/main/portainer-template.json,https://github.com/libredb/libredb-studio/,app,unknown,
+seawise_client,https://raw.githubusercontent.com/seawise-io/seawise-client/main/portainer-template.json,https://github.com/seawise-io/seawise-client/,app,unknown,
+opentodo,https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/deploy/portainer/portainer-template.json,https://github.com/OpenTodoApp/OpenTodo/,app,unknown,
+armanckeser_selfhost,https://armanckeser.github.io/selfhost-apps/portainer/templates.json,https://github.com/armanckeser/selfhost-apps/,collection,unknown,
+yuvomi,https://raw.githubusercontent.com/ulsklyc/yuvomi/main/deploy/portainer/portainer-template.json,https://github.com/ulsklyc/yuvomi/,app,unknown,
+asobeast,https://raw.githubusercontent.com/AsoBeast/asobeast/main/portainer-template.json,https://github.com/AsoBeast/asobeast/,app,unknown,
+manawg,https://raw.githubusercontent.com/Abuarchiv/manawg/main/portainer-template.json,https://github.com/Abuarchiv/manawg/,app,unknown,
+ferret,https://raw.githubusercontent.com/ferret-project/ferret/main/contrib/portainer/template.json,https://github.com/ferret-project/ferret/,app,unknown,
+excaliself,https://raw.githubusercontent.com/maciekzygmunt/excaliself/main/portainer-template.json,https://github.com/maciekzygmunt/excaliself/,app,unknown,
+contrack,https://raw.githubusercontent.com/arvarik/contrack/main/portainer-template.json,https://github.com/arvarik/contrack/,app,unknown,
+life_console,https://raw.githubusercontent.com/TJ-coding/life-console/main/packaging/portainer/portainer-template.json,https://github.com/TJ-coding/life-console/,app,unknown,
+sitewatcher,https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/portainer-template.json,https://github.com/NikKurkov/sitewatcher/,app,unknown,
+lissy93_templates,https://raw.githubusercontent.com/lissy93/portainer-templates/refs/heads/main/templates.json,https://github.com/lissy93/portainer-templates/,collection,v3,Large v3 collection
+thelustriva_collection,https://raw.githubusercontent.com/TheLustriVA/portainer-templates-Nov-2022-collection/refs/heads/main/templates_2_2_rc_2_2.json,https://github.com/TheLustriVA/portainer-templates-Nov-2022-collection/,collection,v2,Nov 2022 collection
+ntv_one_templates,https://raw.githubusercontent.com/ntv-one/portainer/refs/heads/main/template.json,https://github.com/ntv-one/portainer/,collection,unknown,
+ethibox_awesome_stacks,https://raw.githubusercontent.com/ethibox/awesome-stacks/refs/heads/master/templates.json,https://github.com/ethibox/awesome-stacks/,collection,v3,Awesome stacks
+rakwireless_templates,https://raw.githubusercontent.com/RAKWireless/portainer-templates/refs/heads/master/portainer_app_template.json,https://github.com/RAKWireless/portainer-templates/,collection,unknown,RAK Wireless / IoT focused
+camunda_templates,https://raw.githubusercontent.com/camunda/portainer-templates/refs/heads/master/templates.json,https://github.com/camunda/portainer-templates/,collection,unknown,Camunda / BPM related
+nucs_merged,https://raw.githubusercontent.com/Nucs/portainer_templates/main/releases/templates.json,https://github.com/Nucs/portainer_templates/,collection,unknown,Merged templates (weekly updates)
+docker_friends,https://raw.githubusercontent.com/docker-friends/portainer-templates/main/app-templates.json,https://github.com/docker-friends/portainer-templates/,collection,unknown,Community-driven collection
+dockyard_bauerpawel,https://raw.githubusercontent.com/bauerpawel/DOCKYARD/main/templates.json,https://github.com/bauerpawel/DOCKYARD/,collection,v3,v3 gallery (YAML-generated)
+djcath_templates,https://raw.githubusercontent.com/djcath/portainer_templates/master/Template/template.json,https://github.com/djcath/portainer_templates/,collection,unknown,Selfhosted / media focused
+smithart_templates,https://raw.githubusercontent.com/smithart/portainer-templates/master/templates.json,https://github.com/smithart/portainer-templates/,collection,unknown,
+telosalliance_v3,https://raw.githubusercontent.com/TelosAlliance/portainer_templates/main/templates-v3.json,https://github.com/TelosAlliance/portainer_templates/,collection,v3,Telos Alliance products
+guekka_aggregator,https://raw.githubusercontent.com/Guekka/portainer_templates_aggregator/main/merged.json,https://github.com/Guekka/portainer_templates_aggregator/,collection,unknown,Daily aggregated popular templates
+homelabgeneration,https://raw.githubusercontent.com/HomelabGeneration/portainer-templates/main/templates/templates.json,https://github.com/HomelabGeneration/portainer-templates/,collection,unknown,Compiled Portainer templates
+pi_hosted_arm32,https://raw.githubusercontent.com/novaspirit/pi-hosted/master/template/portainer-v2-arm32.json,https://github.com/novaspirit/pi-hosted/,collection,v2,Raspberry Pi ARM32
+pi_hosted_arm64,https://raw.githubusercontent.com/novaspirit/pi-hosted/master/template/portainer-v2-arm64.json,https://github.com/novaspirit/pi-hosted/,collection,v2,Raspberry Pi ARM64
+pi_hosted_amd64,https://raw.githubusercontent.com/novaspirit/pi-hosted/master/template/portainer-v2-amd64.json,https://github.com/novaspirit/pi-hosted/,collection,v2,Raspberry Pi AMD64
+mycroftwilde_templates,https://raw.githubusercontent.com/mycroftwilde/portainer_templates/master/Template/template.json,https://github.com/mycroftwilde/portainer_templates/,collection,unknown,Community templates
+technorabilia_lsio_v2,https://raw.githubusercontent.com/technorabilia/portainer-templates/main/lsio/templates/templates-2.0.json,https://github.com/technorabilia/portainer-templates/,collection,v2,LinuxServer.io legacy v2
