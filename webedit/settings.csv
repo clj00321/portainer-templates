@@ -1,5 +1,6 @@
 name,url,maintainer,kind,notes
 portainer_official,https://raw.githubusercontent.com/portainer/templates/refs/heads/master/templates.json,https://github.com/portainer/templates/,collection,v2 (master branch; v3 available on v3 branch)
+portainer_official_v3,https://raw.githubusercontent.com/portainer/templates/v3/templates.json,https://github.com/portainer/templates/,collection,Official v3 templates
 technorabilia_lsio,https://raw.githubusercontent.com/technorabilia/portainer-templates/main/lsio/templates/templates.json,https://github.com/technorabilia/portainer-templates/,collection,LinuxServer.io based
 xneo1_templates,https://raw.githubusercontent.com/xneo1/portainer_templates/master/Template/template.json,https://github.com/xneo1/portainer_templates/,collection,
 mediadepot_templates,https://raw.githubusercontent.com/mediadepot/templates/master/portainer.json,https://github.com/mediadepot/templates/,collection,
@@ -32,3 +33,10 @@ ntv_one_templates,https://raw.githubusercontent.com/ntv-one/portainer/refs/heads
 ethibox_awesome_stacks,https://raw.githubusercontent.com/ethibox/awesome-stacks/refs/heads/master/templates.json,https://github.com/ethibox/awesome-stacks/,collection,Awesome stacks (v3)
 rakwireless_templates,https://raw.githubusercontent.com/RAKWireless/portainer-templates/refs/heads/master/portainer_app_template.json,https://github.com/RAKWireless/portainer-templates/,collection,RAK Wireless / IoT focused
 camunda_templates,https://raw.githubusercontent.com/camunda/portainer-templates/refs/heads/master/templates.json,https://github.com/camunda/portainer-templates/,collection,Camunda / BPM related
+nucs_merged,https://raw.githubusercontent.com/Nucs/portainer_templates/main/releases/templates.json,https://github.com/Nucs/portainer_templates/,collection,Merged templates (weekly updates)
+docker_friends,https://raw.githubusercontent.com/docker-friends/portainer-templates/main/app-templates.json,https://github.com/docker-friends/portainer-templates/,collection,Community-driven collection
+dockyard_bauerpawel,https://raw.githubusercontent.com/bauerpawel/DOCKYARD/main/templates.json,https://github.com/bauerpawel/DOCKYARD/,collection,v3 gallery (YAML-generated)
+djcath_templates,https://raw.githubusercontent.com/djcath/portainer_templates/master/Template/template.json,https://github.com/djcath/portainer_templates/,collection,Selfhosted / media focused
+smithart_templates,https://raw.githubusercontent.com/smithart/portainer-templates/master/templates.json,https://github.com/smithart/portainer-templates/,collection,
+telosalliance_v3,https://raw.githubusercontent.com/TelosAlliance/portainer_templates/main/templates-v3.json,https://github.com/TelosAlliance/portainer_templates/,collection,Telos Alliance products
+guekka_aggregator,https://raw.githubusercontent.com/Guekka/portainer_templates_aggregator/main/merged.json,https://github.com/Guekka/portainer_templates_aggregator/,collection,Daily aggregated popular templates
